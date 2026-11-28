@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GBee - Data Usage Tracker - MyOpen Series</title>
+  <!-- Apply saved theme before first paint. -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('myopen-theme');
+        if (t === 'light' || t === 'dark') {
+          document.documentElement.setAttribute('data-theme', t);
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <meta name="description"
+    content="GBee is an iPhone and iPad data usage tracker that resets on your bill day and counts cellular and Wi-Fi separately. No VPN, no data collection, no ads, no subscription." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@300;400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Noto+Sans+TC:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../assets/common.css">
+  <link rel="stylesheet" href="../assets/product.css">
+  <link rel="alternate" hreflang="en" href="https://www.myopen.app/gbee/" />
+  <link rel="alternate" hreflang="zh-Hant" href="https://www.myopen.app/gbee/index.zh-hant.html" />
+  <link rel="alternate" hreflang="x-default" href="https://www.myopen.app/gbee/" />
+</head>
+
+<body>
+  <nav>
+    <div class="nav-inner">
+      <a href="../" class="nav-logo">myopen.app</a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#legal">Legal</a></li>
+        <li><a href="../">All Apps</a></li>
+        <li><a href="index.zh-hant.html" hreflang="zh-Hant" lang="zh-Hant">中文</a></li>
+        <li>
+          <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme" title="Toggle theme">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+            </svg>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="container">
+      <p class="hero-eyebrow">Utility</p>
+      <h1>GBee - Data Usage Tracker</h1>
+      <p class="hero-sub">The iPhone's "Current Period" only resets when you remember to tap it. GBee resets on your
+        bill day, every month, so a glance at the widget tells you how many GB you've used this cycle. Cellular and
+        Wi-Fi are counted separately.</p>
+      <p class="hero-note">No VPN. No data collection. No ads. No subscription. For iPhone and iPad, iOS 17 or later.
+      </p>
+      <div class="hero-actions">
+        <span class="btn btn-store" aria-disabled="true">Not yet on the App Store</span>
+        <a href="privacy-policy.html" class="btn btn-legal">Privacy Policy</a>
+        <a href="terms.html" class="btn btn-legal">Terms of Use</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="features">
+    <div class="container">
+      <p class="section-label">Features</p>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <h3>Resets on Your Bill Day</h3>
+          <ul class="feature-list">
+            <li>Set your bill day and data limit once; a new cycle starts automatically every month</li>
+            <li>Cellular usage shown in GB, easy to read</li>
+            <li>Starting mid-cycle? Enter what you've already used</li>
+            <li>Home Screen and Lock Screen widgets, updated hourly, with a refresh button</li>
+          </ul>
+        </article>
+
+        <article class="feature-card">
+          <h3>Unlock More (One-Time Purchase)</h3>
+          <ul class="feature-list">
+            <li>Wi-Fi usage tracked separately</li>
+            <li>Usage forecast: where this cycle is heading, and when you might run out</li>
+            <li>Notifications at 80% and 100%, plus an early warning when you're on pace to go over</li>
+            <li>Separate hotspot limit for plans that cap Wi-Fi tethering</li>
+            <li>End-of-cycle summary and unlimited history, by cycle and by day</li>
+          </ul>
+        </article>
+
+        <article class="feature-card">
+          <h3>Private by Design</h3>
+          <ul class="feature-list">
+            <li>No VPN: GBee reads your device's network counters directly</li>
+            <li>No data collected, no connection to developer or third-party servers</li>
+            <li>Your usage history stays on your device</li>
+            <li>No ads, not even in the free version</li>
+          </ul>
+        </article>
+
+        <article class="feature-card">
+          <h3>Please Note</h3>
+          <ul class="feature-list">
+            <li>GBee estimates usage from counters recorded on your device; figures may differ from your carrier's
+              billing, and your carrier's numbers are the reference</li>
+            <li>iOS does not separate 4G and 5G data, so cellular usage is shown as one total</li>
+            <li>Hotspot usage counts Wi-Fi tethering only; USB and Bluetooth tethering are included in the cellular
+              total</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing">
+    <div class="container">
+      <p class="section-label">Pricing</p>
+      <div class="pro-card">
+        <div class="pro-copy">
+          <h2>Free to use. Unlock once if you need more.</h2>
+          <p>Bill-day tracking and widgets are free. Advanced features are a one-time purchase of USD 1.99 (local
+            prices may vary by region), with Family Sharing. You can try every advanced feature free for 2 months
+            first. No subscription.</p>
+        </div>
+        <div class="hero-actions">
+          <a href="privacy-policy.html" class="btn btn-legal">Privacy Policy</a>
+          <a href="terms.html" class="btn btn-legal">Terms of Use</a>
+          <a href="mailto:support@myopen.app" class="btn btn-legal">Contact</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="legal">
+    <div class="container">
+      <p class="section-label">Legal</p>
+      <div class="legal-grid">
+        <article class="legal-card">
+          <h3>Privacy Policy</h3>
+          <p>GBee does not collect any data. Usage figures stay on your device; purchases are handled by Apple.</p>
+          <div class="legal-actions">
+            <a href="privacy-policy.html" class="btn btn-legal">Privacy Policy</a>
+          </div>
+        </article>
+
+        <article class="legal-card">
+          <h3>Terms of Use</h3>
+          <p>GBee uses Apple's Standard End User License Agreement (EULA) as its terms of use.</p>
+          <div class="legal-actions">
+            <a href="terms.html" class="btn btn-legal">Terms of Use</a>
+          </div>
+        </article>
+
+        <article class="legal-card">
+          <h3>Licenses</h3>
+          <p>GBee uses the open-source library GRDB.swift (MIT License). See the full license text.</p>
+          <div class="legal-actions">
+            <a href="licenses.html" class="btn btn-legal">Open Licenses</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <p class="footer-logo">GBee</p>
+          <p class="footer-tagline">Data usage that resets on your bill day. No VPN, no data collection.</p>
+        </div>
+        <ul class="footer-links">
+          <li><a href="../">All Apps</a></li>
+          <li><a href="privacy-policy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="licenses.html">Licenses</a></li>
+          <li><a href="mailto:support@myopen.app">Contact</a></li>
+          <li><a href="index.zh-hant.html" hreflang="zh-Hant" lang="zh-Hant">中文</a></li>
+        </ul>
+      </div>
+      <p class="footer-copy">© 2026 MyOpen Apps</p>
+    </div>
+  </footer>
+  <script src="../assets/theme.js"></script>
+</body>
+
+</html>
