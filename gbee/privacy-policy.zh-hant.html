@@ -9,13 +9,13 @@
         if (t === 'light' || t === 'dark') {
           document.documentElement.setAttribute('data-theme', t);
         }
-      } catch (e) {}
+      } catch (e) { }
     })();
   </script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>GBee 隱私權政策</title>
-  <meta name="description" content="GBee 流量統計的隱私權政策：GBee 不收集任何資料。" />
+  <title>隱私權政策 — GBee</title>
+  <meta name="description" content="myopen.app 的 GBee 隱私權政策。" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -29,41 +29,38 @@
 </head>
 
 <body>
-
   <nav>
     <div class="nav-inner">
       <a href="../index.zh-hant.html" class="nav-logo">myopen.app</a>
       <ul class="nav-links">
-        <li><a href="index.zh-hant.html">產品</a></li>
-        <li><a href="terms.zh-hant.html">條款</a></li>
-        <li><a href="licenses.zh-hant.html">授權</a></li>
+        <li><a href="index.zh-hant.html">GBee</a></li>
         <li><a href="../index.zh-hant.html">所有 App</a></li>
         <li><a href="privacy-policy.html" hreflang="en" lang="en">English</a></li>
         <li>
           <button class="theme-toggle" data-theme-toggle aria-label="切換主題" title="切換主題">
-            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
             </svg>
-            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="12" cy="12" r="4" />
-              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
+              <path
+                d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41" />
             </svg>
           </button>
         </li>
       </ul>
     </div>
   </nav>
-
   <div class="wrap">
     <div class="top">
       <div>
         <div class="badge">
-          <span>MyOpen · CodeTo2050</span>
-          <span>｜</span>
-          <span>Legal</span>
+          <span>myopen.app</span>
         </div>
 
-        <h1>GBee 隱私權政策</h1>
+        <h1>隱私權政策</h1>
 
         <div class="muted">
           <span>最後更新：</span>
@@ -72,7 +69,7 @@
       </div>
 
       <div>
-        <div class="badge">版本：1.0.0</div>
+        <div class="badge">文件版本：1.0.0</div>
       </div>
     </div>
 
@@ -81,130 +78,141 @@
       <a href="privacy-policy.zh-hant.html" class="active" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
     </div>
 
+    <!-- Profile / contact -->
     <div class="card">
-      <h2>重點摘要</h2>
-      <ul>
-        <li>GBee <strong>不收集任何資料</strong>。開發者拿不到你的用量數字、設定或任何識別碼。</li>
-        <li>GBee <strong>不連到任何開發者或第三方伺服器</strong>。唯一的對外連線是 Apple 的 App Store（StoreKit），用於購買。</li>
-        <li>GBee <strong>沒有任何分析、追蹤或廣告 SDK</strong>。</li>
-        <li>GBee 記錄的一切都只留在你的裝置上。</li>
-      </ul>
-    </div>
+      <h2>1. 資料控管者與聯絡方式</h2>
 
-    <div class="card">
-      <h2>1. 我們是誰與聯絡方式</h2>
       <p>
-        <span>開發者：</span>
-        <strong>Robert Yang（MyOpen）</strong><br />
-        <span>電子郵件：</span>
+        <strong>控管者：</strong>Robert Yang<br />
+
+        <strong>電子郵件：</strong>
         <a href="mailto:support@myopen.app">support@myopen.app</a><br />
-        <span>網站：</span>
-        <a href="https://www.myopen.app/gbee/index.zh-hant.html">https://www.myopen.app/gbee/</a>
+
+        <strong>網站：</strong>
+        <a href="https://myopen.app">https://myopen.app</a>
       </p>
-      <p>本隱私權政策適用於 iOS 與 iPadOS App「GBee 流量統計」（以下稱「GBee」或「本 App」）及其小工具，屬於 MyOpen App 系列。</p>
+
     </div>
 
     <div class="card">
-      <h2>2. GBee 在你的裝置上存了什麼</h2>
-      <p>為了顯示流量用量，GBee 會把下列資訊<strong>只存在你的裝置上</strong>：放在本 App 的 App Group 容器裡的本機資料庫（SQLite）與設定，只有 GBee 和它自己的小工具讀得到。</p>
+      <p>
+        本隱私權政策適用於 <strong>GBee</strong>（以下稱「本 App」）及其小工具，這是 myopen.app 開發的 iPhone／iPad 流量統計 App。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>2. 我們可能收集的資料</h2>
+      <h3>2.1 你提供的資料</h3>
       <ul>
-        <li><strong>網路流量計數：</strong>從系統網路介面計數器讀到的行動網路、Wi-Fi、Wi-Fi 熱點收送位元組數。這只是總數；GBee 看不到你傳輸的內容、瀏覽了哪些網站，也不知道是哪個 App 用掉的流量。</li>
-        <li><strong>你的方案設定：</strong>例如帳單日、流量上限、熱點上限、外觀選擇。</li>
-        <li><strong>購買狀態：</strong>進階功能是否已解鎖或在試用中，資料來自你裝置上的 App Store。</li>
+        <li>我們不收集也不上傳你在本 App 輸入的任何內容。你的方案設定（例如帳單日、流量上限、熱點上限）只留在你的裝置上。</li>
+        <li>客服往來：只有在你寫信給我們時，我們才會收到你選擇提供的資訊。</li>
       </ul>
-      <p>這些資訊都不會傳給我們或任何人。我們沒有可以接收這些資料的伺服器。</p>
+
+      <h3>2.2 只在你的裝置上處理的資料</h3>
+      <p>
+        為了顯示流量用量，本 App 會讀取系統的網路介面計數器：行動網路、Wi-Fi、Wi-Fi 熱點的收送位元組數。這只是總數；本 App 看不到你傳輸的內容、瀏覽了哪些網站，也不知道是哪個 App 用掉的流量。本 App 不使用 VPN 或 Network Extension。
+      </p>
+      <p>
+        這些計數、你的設定與購買狀態只存在你的裝置上：放在本 App 的 App Group 容器裡的本機資料庫（SQLite），只有 GBee 自己的小工具讀得到。這些資料不會傳給我們或任何人。
+      </p>
+
+      <h3>2.3 自動收集的技術資料</h3>
+      <p>
+        本 App 不收集個人資料、分析資料或裝置識別碼，也沒有啟用任何分析或當機回報工具。本 App 不連到任何由我們或第三方經營的伺服器。
+      </p>
+      <p>
+        <strong>App 內購買：</strong>本 App 提供一次買斷的選購項目來解鎖進階功能，以及一個價格為 0 的內購作為免費試用。所有購買都由 <strong>Apple App Store</strong> 透過 Apple 的 StoreKit 框架處理，這也是本 App 唯一的對外連線。購買在你的裝置上驗證；我們不會收到或儲存你的付款資料、姓名或 Apple 帳號資訊。
+      </p>
+
+      <h3>2.4 需要權限的資料</h3>
+      <p>
+        <strong>通知：</strong>設定流程最後一步，本 App 會請求傳送通知的權限（例如用量達到流量上限的 80%、100% 時提醒）。這些是在你裝置上產生的本機通知，不經過任何伺服器。你隨時可以在 iOS「設定」裡關閉。
+      </p>
+      <p>
+        <strong>動作感測：</strong>使用 GBee 主題時，本期畫面上的蜂蜜會跟著裝置傾斜晃動。本 App 只在那個畫面顯示時讀取動作感測器（Core Motion），離開畫面、切到其他 App 或鎖定螢幕就停止。這不需要權限、不會跳出詢問；動作資料不存檔，也不會離開你的裝置。
+      </p>
+      <p>
+        本 App 不要求、也不使用其他系統權限，包括位置、聯絡人、照片、相機或麥克風，也不會要求跨 App 或網站追蹤你。
+      </p>
+      <p class="muted">
+        如果日後的版本加入需要系統權限的功能，我們會在 App 內清楚告知，並同步更新本隱私權政策。
+      </p>
     </div>
 
     <div class="card">
-      <h2>3. 對外連線</h2>
-      <p>GBee 不連到任何由開發者或第三方經營的伺服器。唯一的對外連線是 Apple 的 StoreKit，用來顯示價格、開始免費試用、購買與恢復購買；這些通訊由 Apple 處理。</p>
-      <p>GBee 不使用 VPN 或 Network Extension 計算流量。</p>
+      <h2>3. 我們如何使用你的資料</h2>
+      <p>我們不在本 App 中收集個人資料。用量資料與設定只在你的裝置上用來顯示用量、預測與提醒。如果你寫信給我們，你的資訊只會用來回覆你的詢問。</p>
     </div>
 
     <div class="card">
-      <h2>4. 權限與感測器</h2>
-      <h3>4.1 通知</h3>
-      <p>設定流程最後一步，GBee 會請求傳送通知的權限（例如用量達到上限的 80%、100% 時提醒）。這些是在你裝置上產生的本機通知，不經過任何伺服器。你隨時可以在 iOS「設定」App 裡關閉。</p>
-
-      <h3>4.2 動作感測（Core Motion）</h3>
-      <p>使用 GBee 主題時，本期畫面上的蜂蜜會跟著手機傾斜晃動。為此，GBee 只在那個畫面顯示時讀取裝置的動作感測器（Core Motion），離開畫面、切到其他 App 或鎖定螢幕就停止。這不需要權限、不會跳出詢問；動作資料不存檔，也不會離開你的裝置。</p>
-
-      <h3>4.3 GBee 不會存取的資料</h3>
-      <p>GBee 不要求存取你的位置、聯絡人、照片、相機、麥克風或健康資料，也不會要求跨 App 或網站追蹤你。</p>
-    </div>
-
-    <div class="card">
-      <h2>5. 購買</h2>
-      <p>GBee 提供一次買斷的內購來解鎖進階功能，以及一個價格為 0 的內購作為免費試用。所有購買都由 Apple 透過 App Store 處理，我們拿不到你的付款資料、姓名或 Apple 帳號資訊。Apple 依其隱私權政策處理交易資料：<a href="https://www.apple.com/tw/legal/privacy/" target="_blank" rel="noopener">https://www.apple.com/tw/legal/privacy/</a>。</p>
-    </div>
-
-    <div class="card">
-      <h2>6. 分析、廣告與追蹤</h2>
-      <p>本 App <strong>不使用</strong>：</p>
+      <h2>4. 處理資料的法律依據（GDPR）</h2>
+      <p>本 App 不收集個人資料，因此我們不處理來自本 App 的個人資料。購買由 Apple App Store 以獨立控管者身分處理。對於你寄給我們的客服信件，我們依據：</p>
       <ul>
-        <li>分析或當機回報 SDK</li>
-        <li>廣告或廣告識別碼</li>
-        <li>追蹤技術或 Cookie</li>
-      </ul>
-      <p>我們不出售也不分享任何資料，因為我們手上沒有任何資料。</p>
-      <p>如果你在 iOS「設定」→「隱私權與安全性」→「分析與改進功能」開啟了「與 App 開發者分享」，Apple 可能會把當機報告與使用統計提供給開發者。這是由你控制、由 Apple 執行的 iOS 功能，不屬於 GBee。</p>
-    </div>
-
-    <div class="card">
-      <h2>7. 備份、保存與刪除</h2>
-      <ul>
-        <li>只要 App 還裝著，GBee 的資料就存在你的裝置上。</li>
-        <li>如果你用 iCloud 備份或電腦備份裝置，GBee 的本機資料可能包含在備份裡。備份由你控制、由 Apple 處理，我們無法存取。</li>
-        <li>刪除 App 就會把它的資料從你的裝置上移除。</li>
-      </ul>
-    </div>
-
-    <div class="card">
-      <h2>8. 電子郵件客服</h2>
-      <p>如果你寫信給我們，我們只會收到你選擇提供的資訊（例如電子郵件地址與信件內容），只用來回覆你；你隨時可以要求我們刪除這些往來信件。</p>
-    </div>
-
-    <div class="card">
-      <h2>9. 兒童隱私</h2>
-      <p>GBee 不向任何人收集個人資料，兒童也一樣。如果兒童寫信給我們，家長或監護人可以要求我們刪除那些信件。</p>
-    </div>
-
-    <div class="card">
-      <h2>10. 你的權利（GDPR／CCPA）</h2>
-      <p>因為 GBee 不收集個人資料，我們手上沒有你的資料可供查閱、更正、匯出或刪除。不論你位於歐盟、英國、加州或其他地區，如對自身權利有疑問，歡迎聯絡我們，我們會確認：</p>
-      <ul>
-        <li>本 App 不收集個人資料</li>
-        <li>本 App 的所有資料只存在你的裝置上</li>
-        <li>刪除 App 就會移除本機儲存的資料</li>
+        <li><strong>正當利益：</strong>回覆你寄給我們的客服信件。</li>
       </ul>
     </div>
 
     <div class="card">
-      <h2>11. 本政策的變更</h2>
-      <p>如果本 App 處理資料的方式改變，本頁會在同一個版本更新，並標上新的版本號與「最後更新」日期。本政策的版本號跟隨 App 的版本。</p>
+      <h2>5. 第三方服務</h2>
+      <p>
+        <strong>Apple App Store</strong>（獨立控管者）處理你的付款並發行本 App，可能依其政策處理交易資料。請參閱 Apple 隱私權政策：<a
+          href="https://www.apple.com/tw/legal/privacy/" target="_blank" rel="noopener">apple.com/tw/legal/privacy</a>。
+      </p>
+      <p>
+        除了 Apple App Store，本 App 不使用任何第三方 SDK、分析工具、廣告網路或追蹤技術。
+      </p>
+      <p>我們不出售、出租或交換個人資料。</p>
+      <p class="muted">
+        如果你在 iOS「設定」→「隱私權與安全性」→「分析與改進功能」開啟了「與 App 開發者分享」，Apple 可能會把當機報告與使用統計提供給開發者。這是由你控制、由 Apple 執行的 iOS 功能，不屬於本 App。
+      </p>
     </div>
 
     <div class="card">
-      <h2>12. 聯絡我們</h2>
-      <p>對本隱私權政策有任何疑問：<a href="mailto:support@myopen.app">support@myopen.app</a></p>
-      <p class="muted">本政策以繁體中文與英文提供；兩者內容相同。</p>
+      <h2>6. 資料保存與刪除</h2>
+      <p>我們不收集也不儲存個人資料。用量紀錄與設定存在你的裝置上，刪除本 App 即可清除。</p>
+      <p>
+        <strong>裝置備份：</strong>如果你用 iCloud 備份或電腦備份裝置，本 App 的本機資料可能包含在備份裡。備份由你控制、由 Apple 處理，我們無法存取。
+      </p>
+      <p>
+        <strong>購買資料：</strong>你的 App 內購買紀錄由 Apple 保存。你隨時可以用本 App 的「恢復購買」取回先前的購買；退款申請由 Apple App Store 依其政策處理。
+      </p>
+      <p>如果你曾寫信給我們，可以隨時要求刪除那些往來信件。</p>
+    </div>
+
+    <div class="card">
+      <h2>7. 安全</h2>
+      <p>我們不在本 App 中收集或儲存個人資料。如果你寫信給我們，我們會以合理措施保護這些通訊，但沒有任何方法能百分之百安全。</p>
+    </div>
+
+    <div class="card">
+      <h2>8. 兒童隱私</h2>
+      <p>本 App 並非以未滿 13 歲（或你所在地區法定年齡）的兒童為對象。我們不會在知情的情況下收集兒童的個人資料。如果你認為有兒童寫信給我們並提供了個人資料，請聯絡我們要求刪除。</p>
+    </div>
+
+    <div class="card">
+      <h2>9. 你的權利</h2>
+      <p>因為我們不在本 App 中收集個人資料，大多數查閱、更正或刪除資料的權利並不適用。如果你寫信給我們，可以要求刪除那些往來信件。</p>
+      <p><strong>聯絡：</strong><a href="mailto:support@myopen.app">support@myopen.app</a></p>
+
+    </div>
+
+    <div class="card">
+      <h2>10. 國際使用者</h2>
+      <p>本 App 在全球提供。由於本 App 本身不收集個人資料，不會有直接的跨境傳輸。</p>
+      <p>
+        購買資料由 Apple 管理，可能傳輸或儲存在 Apple 位於世界各地的伺服器。詳情請參閱 Apple 隱私權政策。
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>11. 更新</h2>
+      <p>我們可能更新本政策，變更會公布在本頁並更新「最後更新」日期。如果本 App 處理資料的方式改變，本政策會在同一個版本更新。重大變更會在可行時於 App 內通知。</p>
+      <p class="muted">本政策以英文與繁體中文提供，兩者內容相同。</p>
     </div>
 
     <div class="footer">
-      <div class="footer-shell">
-        <div class="footer-brand">
-          <p class="footer-logo">GBee</p>
-          <p class="footer-tagline">依帳單日自動歸零的流量統計。不用 VPN，不收集資料。</p>
-        </div>
-        <ul class="footer-links">
-          <li><a href="index.zh-hant.html">產品</a></li>
-          <li><a href="privacy-policy.zh-hant.html">隱私權</a></li>
-          <li><a href="terms.zh-hant.html">條款</a></li>
-          <li><a href="licenses.zh-hant.html">授權</a></li>
-          <li><a href="mailto:support@myopen.app">聯絡</a></li>
-        </ul>
-      </div>
-      <p class="footer-copy">© 2026 MyOpen Apps</p>
+      <div class="hr"></div>
+      <p class="muted">GBee — myopen.app 的作品。</p>
     </div>
   </div>
   <script src="../assets/theme.js"></script>
